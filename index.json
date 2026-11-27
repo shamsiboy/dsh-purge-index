@@ -20,9 +20,9 @@
         "zh": "宿主策略补丁、提示词与规则管理、诊断、校验更新和本机备份回滚。"
       },
       "author": "kingcharleslzy-ai; original dsh-purge by YuJunZhiXue",
-      "homepage": "https://gh-proxy.com/https://github.com/kingcharleslzy-ai/dsh-purge#readme",
+      "homepage": "https://gitee.com/shamsi/dsh-purge",
       "repository": {
-        "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge"
+        "url": "https://gitee.com/shamsi/dsh-purge"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxNjY1MzQiLz48dGV4dCB4PSIzMiIgeT0iNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjQ0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+UDwvdGV4dD48L3N2Zz4=",
       "versions": [
@@ -31,7 +31,7 @@
           "publishTimestamp": 1794929853,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "64613e927c678e7f2f924fe856f98bb54a9a0cbd"
           },
           "engines": {
@@ -43,7 +43,7 @@
           "publishTimestamp": 1794922418,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "6b4a6347e3946731dacc064d9e4715014587cf77"
           },
           "engines": {
@@ -55,7 +55,7 @@
           "publishTimestamp": 1794816903,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "62869aba2b22c9323c796a0631ebcf92c4173b7c"
           },
           "engines": {
@@ -67,7 +67,7 @@
           "publishTimestamp": 1794813021,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "ccf113a74c32333085ab82e729c5766a43b891b9"
           },
           "engines": {
@@ -79,7 +79,7 @@
           "publishTimestamp": 1794811991,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "e0f1ff4e90e034c9c3a999285c34983caf350ae3"
           },
           "engines": {
@@ -91,7 +91,7 @@
           "publishTimestamp": 1794808829,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "51e95163e671a6e74344d099716fda2b4e49c233"
           },
           "engines": {
@@ -103,7 +103,7 @@
           "publishTimestamp": 1794596860,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "fe7d3c3621843c6a5240d8229770fdfffe79be44"
           },
           "engines": {
@@ -115,7 +115,7 @@
           "publishTimestamp": 1794592395,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "de914b2f97dcb703bb4da8b752f419ebf65cb210"
           },
           "engines": {
@@ -127,7 +127,7 @@
           "publishTimestamp": 1794590499,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "560eef21bf27fd6206da486b4fb7de8a503bfc59"
           },
           "engines": {
@@ -139,7 +139,7 @@
           "publishTimestamp": 1794587143,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "c5f1dc9c0bd0ee15f6c09944c0353d6a53df2c8e"
           },
           "engines": {
@@ -151,7 +151,7 @@
           "publishTimestamp": 1794580622,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "af1c872ab3f821505efa6fcfad1816233ae692e3"
           },
           "engines": {
@@ -163,7 +163,7 @@
           "publishTimestamp": 1794577795,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3be7567b8ba8460e63809fc27a91667f4091511a"
           },
           "engines": {
@@ -175,7 +175,7 @@
           "publishTimestamp": 1794505388,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "003ae687b54d1da756a20de6b6cd77d0828768c0"
           },
           "engines": {
@@ -187,7 +187,7 @@
           "publishTimestamp": 1794504831,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "714f4e49d0263b48370021814d93dbfd9a1d25d4"
           },
           "engines": {
@@ -199,7 +199,7 @@
           "publishTimestamp": 1794499261,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "825b4f2a17bec31ba9e841bf62decb871f1f559f"
           },
           "engines": {
@@ -211,7 +211,7 @@
           "publishTimestamp": 1794497190,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "7a768a6b563afeec3494138a2fd736b2e7aa2025"
           },
           "engines": {
@@ -223,7 +223,7 @@
           "publishTimestamp": 1794414560,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "accadd4062d6aa739d3bbf83f355515c99423baf"
           },
           "engines": {
@@ -235,7 +235,7 @@
           "publishTimestamp": 1794413045,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "77233ef1a42955700ae7daca8eb392f32f010d5d"
           },
           "engines": {
@@ -247,7 +247,7 @@
           "publishTimestamp": 1794406402,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "8d97681292120ce63db87d3f276d2ce2d24f5d5f"
           },
           "engines": {
@@ -259,7 +259,7 @@
           "publishTimestamp": 1794405706,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "d434457cb4e4c9dbbe6c1f692151082050cf2c7b"
           },
           "engines": {
@@ -271,7 +271,7 @@
           "publishTimestamp": 1794404797,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "f2a8a5331547d4546ccef13825c7e960ee554a6a"
           },
           "engines": {
@@ -283,7 +283,7 @@
           "publishTimestamp": 1794327024,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "2eab8c2098eb06d0859d53a85e5cc5a93eee5bac"
           },
           "engines": {
@@ -295,7 +295,7 @@
           "publishTimestamp": 1794326364,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "bd45fa179e30d04f2fc9decd9f5ec4cb7d1bb149"
           },
           "engines": {
@@ -307,7 +307,7 @@
           "publishTimestamp": 1794181723,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "126caa2c99297223a7e0e87e604aecfc802f396e"
           },
           "engines": {
@@ -319,7 +319,7 @@
           "publishTimestamp": 1794148689,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "ffd4c55a9c06759dc8f240ad0ca5a5285106c5f7"
           },
           "engines": {
@@ -331,7 +331,7 @@
           "publishTimestamp": 1793894107,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "1710c877c787d7d03ce21eb234e676f6442ef7ee"
           },
           "engines": {
@@ -343,7 +343,7 @@
           "publishTimestamp": 1793888680,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "5655f88cae4e0218503f2ae9208ad0c0dae47b35"
           },
           "engines": {
@@ -355,7 +355,7 @@
           "publishTimestamp": 1793885288,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "58cc6212fcdd0952e91564f87f1cad4cff093479"
           },
           "engines": {
@@ -367,7 +367,7 @@
           "publishTimestamp": 1793883394,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "9f28f40a8e9fca7a228a9320a17d2245c5fa55b8"
           },
           "engines": {
@@ -379,7 +379,7 @@
           "publishTimestamp": 1793878915,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "66ce5e98e7e0422569edc15a8823f4bf20add4d3"
           },
           "engines": {
@@ -391,7 +391,7 @@
           "publishTimestamp": 1793868634,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "1fd67689b89aa7399f3bc2382df87df2a5f256b8"
           },
           "engines": {
@@ -403,7 +403,7 @@
           "publishTimestamp": 1793863636,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "6ca35dd3c21ace39797f35b4cadc3223e885ee41"
           },
           "engines": {
@@ -415,7 +415,7 @@
           "publishTimestamp": 1793847077,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "d791647347246249ee35ef0dfb86046b2de765ce"
           },
           "engines": {
@@ -427,7 +427,7 @@
           "publishTimestamp": 1793816259,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "da7e899c40f03bce41e9b185cc7f6c7b3b25a50d"
           },
           "engines": {
@@ -439,7 +439,7 @@
           "publishTimestamp": 1793814541,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3064692e07f76095f8be57728ed4d788860ad582"
           },
           "engines": {
@@ -451,7 +451,7 @@
           "publishTimestamp": 1793811025,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "c67e5bb90caa7d5db91da1646e45d38ca9cada03"
           },
           "engines": {
@@ -463,7 +463,7 @@
           "publishTimestamp": 1793801194,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "2560d358cdaad7ac8c1cc99bfdc0433ad2ee7122"
           },
           "engines": {
@@ -475,7 +475,7 @@
           "publishTimestamp": 1793547657,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "d99ccf55e3daaf14d352ce672c1ac8eec14a2332"
           },
           "engines": {
@@ -487,7 +487,7 @@
           "publishTimestamp": 1793543874,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "df1e7884726022721341a5fe74b5c89f1a267174"
           },
           "engines": {
@@ -499,7 +499,7 @@
           "publishTimestamp": 1793437242,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "84c7f61a42944cda4dac70c95d6f1233318996e4"
           },
           "engines": {
@@ -511,7 +511,7 @@
           "publishTimestamp": 1793420555,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "2ad349afb53105c5f507644ca82297c84e292f1f"
           },
           "engines": {
@@ -523,7 +523,7 @@
           "publishTimestamp": 1793412375,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "25fc34ebba107bc3428ffc79b9f081fa0f939365"
           },
           "engines": {
@@ -535,7 +535,7 @@
           "publishTimestamp": 1793373643,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "12f898055959aeb8d1a5e5844bcf7a6e7728191d"
           },
           "engines": {
@@ -547,7 +547,7 @@
           "publishTimestamp": 1793370617,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "8eea9d9e7e711343487231fb7dbbd345b4a421dc"
           },
           "engines": {
@@ -559,7 +559,7 @@
           "publishTimestamp": 1793368228,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "9b751f8dd240e485c456a8eb829c58d9840f0a02"
           },
           "engines": {
@@ -571,7 +571,7 @@
           "publishTimestamp": 1793366459,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "f5e6d8d423fbcb488358bfe107efd3b970cee227"
           },
           "engines": {
@@ -583,7 +583,7 @@
           "publishTimestamp": 1792925193,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "27919a326b6615b1968661a3e749760cec3a2e07"
           },
           "engines": {
@@ -595,7 +595,7 @@
           "publishTimestamp": 1792905212,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "c73d034241a8fc1ca2a6fc4eb48265228cb7aabf"
           },
           "engines": {
@@ -607,7 +607,7 @@
           "publishTimestamp": 1792904638,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "6d2a787b160d49c5f695c8992899ee3e02144e5e"
           },
           "engines": {
@@ -619,7 +619,7 @@
           "publishTimestamp": 1792902852,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "7bcfbd1ccf345a3ae8bb25a19b7b9bf56592b247"
           },
           "engines": {
@@ -631,7 +631,7 @@
           "publishTimestamp": 1792890521,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "bd31a5efc629c0453b0412b76cc63161cd3db422"
           },
           "engines": {
@@ -643,7 +643,7 @@
           "publishTimestamp": 1792822010,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "2004628e8c39628130fd9df9bc83261b73fd8b59"
           },
           "engines": {
@@ -655,7 +655,7 @@
           "publishTimestamp": 1792820167,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "320d4d00e5018cf5f287df0b3bf6a18c897abd6f"
           },
           "engines": {
@@ -667,7 +667,7 @@
           "publishTimestamp": 1792819580,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "8c10e82decde2f6bb51007a4a5106345aaf10c32"
           },
           "engines": {
@@ -679,7 +679,7 @@
           "publishTimestamp": 1792818610,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "471223b8a2d39b32aa6e55824eb4ce5d0741f1ca"
           },
           "engines": {
@@ -691,7 +691,7 @@
           "publishTimestamp": 1792817794,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "7ffa01131695fb46689af9721874e24b804a2ffd"
           },
           "engines": {
@@ -703,7 +703,7 @@
           "publishTimestamp": 1792763932,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "4bb6e23588d5f3a4f257fe4f0b3cac3db5b62c3f"
           },
           "engines": {
@@ -715,7 +715,7 @@
           "publishTimestamp": 1792762096,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "9706f11c6bc6fd4cd5e50274d2d4be2d06eec939"
           },
           "engines": {
@@ -727,7 +727,7 @@
           "publishTimestamp": 1792750803,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "eac2be2e34104a9a82145d7b27c31223487acced"
           },
           "engines": {
@@ -739,7 +739,7 @@
           "publishTimestamp": 1792681726,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "d39d24835bcac5a8fe930a6f1f97f3277495efd2"
           },
           "engines": {
@@ -751,7 +751,7 @@
           "publishTimestamp": 1792676473,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "4df21752908aa67c268db7c1d16c5bad11985024"
           },
           "engines": {
@@ -763,7 +763,7 @@
           "publishTimestamp": 1792669138,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "000b75ec66c46cf5d0c7fd8b32d3dae100751262"
           },
           "engines": {
@@ -775,7 +775,7 @@
           "publishTimestamp": 1792667497,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "72d614f9121828d48ca67962d2f410138527c78d"
           },
           "engines": {
@@ -787,7 +787,7 @@
           "publishTimestamp": 1792634420,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "26bea562101521213e5d50e986a3b61891c81023"
           },
           "engines": {
@@ -799,7 +799,7 @@
           "publishTimestamp": 1792633016,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "f84326b1fb5d4476a9a85b398dd6c71b91ce9d72"
           },
           "engines": {
@@ -811,7 +811,7 @@
           "publishTimestamp": 1792582808,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "1cfd9f7a83eeb84ffe796756a0a98757b001dbeb"
           },
           "engines": {
@@ -823,7 +823,7 @@
           "publishTimestamp": 1792579196,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "e4bc881b9c60f9791131722b2d2f7e44c1442093"
           },
           "engines": {
@@ -835,7 +835,7 @@
           "publishTimestamp": 1792576092,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3f351d5a25d5a48c1dae74bc6aa4a93c3e3c7271"
           },
           "engines": {
@@ -847,7 +847,7 @@
           "publishTimestamp": 1792559293,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3a897dd977dbb222e46bae140f2e7d37b456d13c"
           },
           "engines": {
@@ -859,7 +859,7 @@
           "publishTimestamp": 1792558244,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "991e781d07d9b565bfdddf09967c603c65bc9b88"
           },
           "engines": {
@@ -871,7 +871,7 @@
           "publishTimestamp": 1792554666,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "fa295be1808a010ff7bfc100322446dcc588d630"
           },
           "engines": {
@@ -883,7 +883,7 @@
           "publishTimestamp": 1792554479,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3f770cf58c910addd25a07645112439ad0c6edbf"
           },
           "engines": {
@@ -895,7 +895,7 @@
           "publishTimestamp": 1792553348,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "db810d80f2a03d640ff29201dbf55a5fdbab4487"
           },
           "engines": {
@@ -907,7 +907,7 @@
           "publishTimestamp": 1792511625,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3b3d7566d5d07ae77a7d9d3584f2612c58f85236"
           },
           "engines": {
@@ -919,7 +919,7 @@
           "publishTimestamp": 1792492472,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "8eabdb641636fd73d38d2f0e29fda4823ca2c32e"
           },
           "engines": {
@@ -931,7 +931,7 @@
           "publishTimestamp": 1792478197,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "22bd94042197c5626a5e2f11a4166b02fa28fc24"
           },
           "engines": {
@@ -943,7 +943,7 @@
           "publishTimestamp": 1792427047,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "7da8c16ce2837174cb255bc273abe86d8273dc1a"
           },
           "engines": {
@@ -955,7 +955,7 @@
           "publishTimestamp": 1792420785,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "04be1f27177a42c8bcf4936256ce6b0aa99117d7"
           },
           "engines": {
@@ -967,7 +967,7 @@
           "publishTimestamp": 1792394548,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "7ca6234629c606ff4d0e4e9ec07829768f82b961"
           },
           "engines": {
@@ -979,7 +979,7 @@
           "publishTimestamp": 1792342349,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "806421b50675d9937f88a4ba39fbbe2b9130de14"
           },
           "engines": {
@@ -991,7 +991,7 @@
           "publishTimestamp": 1792332080,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "9e160cf487461f8ad314083f568f425147ee50ce"
           },
           "engines": {
@@ -1003,7 +1003,7 @@
           "publishTimestamp": 1792329217,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "c082a3fcf727345d38b7d2c3f16f83be8a8353b7"
           },
           "engines": {
@@ -1015,7 +1015,7 @@
           "publishTimestamp": 1792327426,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3a5fa29caaa2187235bae771ec323ee95d6cd7f2"
           },
           "engines": {
@@ -1027,7 +1027,7 @@
           "publishTimestamp": 1792322467,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "0f5214999a024193d5bc9920b50ccedeb53b8b8a"
           },
           "engines": {
@@ -1039,7 +1039,7 @@
           "publishTimestamp": 1792321559,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "e038b4962c25d9642cfc1a94a08608c4380dd7f6"
           },
           "engines": {
@@ -1051,7 +1051,7 @@
           "publishTimestamp": 1792321096,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "954abf33bf8d7db2f19c3be7dc25dc275ca7c46b"
           },
           "engines": {
@@ -1063,7 +1063,7 @@
           "publishTimestamp": 1792320402,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "3f1b5b2471e895b886777a465a6b6ec4342076f9"
           },
           "engines": {
@@ -1075,7 +1075,7 @@
           "publishTimestamp": 1792319699,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "59cfd2dc6695eb8ec88ed1e229e66df0538523b1"
           },
           "engines": {
@@ -1087,7 +1087,7 @@
           "publishTimestamp": 1792317824,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "391ec5a3e5084aeb5d689358ae7e294de846a546"
           },
           "engines": {
@@ -1099,7 +1099,7 @@
           "publishTimestamp": 1792317403,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "a4669aba47d2555198851fd0a5ee20f5f21f6019"
           },
           "engines": {
@@ -1111,7 +1111,7 @@
           "publishTimestamp": 1792317233,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "ada24353c48dad8a207be18d473ccd5984e14593"
           },
           "engines": {
@@ -1123,7 +1123,7 @@
           "publishTimestamp": 1792314883,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "5476c8bc17bfd0c27002ae3ac8ce2aa46ea27fe4"
           },
           "engines": {
@@ -1135,7 +1135,7 @@
           "publishTimestamp": 1792312906,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "d6d3593c6ffbf475f26812c270df102a61544e92"
           },
           "engines": {
@@ -1147,7 +1147,7 @@
           "publishTimestamp": 1792308284,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "39b021da6b3177718f957419d60e6f5ce4219ede"
           },
           "engines": {
@@ -1159,7 +1159,7 @@
           "publishTimestamp": 1792305805,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "cfc92f8502d656357ae87a1cb4914873d1b27611"
           },
           "engines": {
@@ -1171,7 +1171,7 @@
           "publishTimestamp": 1792298284,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-purge",
+            "url": "https://gitee.com/shamsi/dsh-purge",
             "commit": "d49225d2a7183265d4e16332c92b12c8d68dcd48"
           },
           "engines": {
@@ -1189,9 +1189,9 @@
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyNDI2MmIiLz48cmVjdCB4PSIxNCIgeT0iMTQiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgcng9IjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzkzYjRmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjUiIGN5PSIyNSIgcj0iNCIgZmlsbD0iIzkzYjRmZiIvPjxwYXRoIGQ9Ik0xNyA0NWwxMi0xMyA4IDggNi02IDcgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzkzYjRmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9zdmc+",
       "author": "kingcharleslzy-ai",
-      "homepage": "https://gh-proxy.com/https://github.com/kingcharleslzy-ai/DSH-Spicy#readme",
+      "homepage": "https://gitee.com/shamsi/dsh-spicy",
       "repository": {
-        "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy"
+        "url": "https://gitee.com/shamsi/dsh-spicy"
       },
       "metadata": {
         "category": "vision",
@@ -1213,7 +1213,7 @@
           "publishTimestamp": 1794592183,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "009a159b2dd6feb8e1e8cdbd36d82d55adb6a56f"
           },
           "engines": {
@@ -1225,7 +1225,7 @@
           "publishTimestamp": 1794590408,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "2a5f7777d4dd324f6c5b340f0095f9b6ebfe584c"
           },
           "engines": {
@@ -1237,7 +1237,7 @@
           "publishTimestamp": 1794587209,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "8f418a0260496e42d2f6550121d5e4f81c2bebea"
           },
           "engines": {
@@ -1249,7 +1249,7 @@
           "publishTimestamp": 1794584391,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "a741d68f163d2de67c4b3ad9f1becc120cf6ce61"
           },
           "engines": {
@@ -1261,7 +1261,7 @@
           "publishTimestamp": 1794580758,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "a22ffe6913cedc17f1b9fb80a33014401a82dab8"
           },
           "engines": {
@@ -1273,7 +1273,7 @@
           "publishTimestamp": 1794580182,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "26596284dfa97f91a79539640322a8453730ffa5"
           },
           "engines": {
@@ -1285,7 +1285,7 @@
           "publishTimestamp": 1794579186,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "472f01551d8a3c75a2808b4fdb808fbb7ceab1fe"
           },
           "engines": {
@@ -1297,7 +1297,7 @@
           "publishTimestamp": 1794409349,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "4c0a642b558d6b0db710075b592c8b3a3ae98201"
           },
           "engines": {
@@ -1309,7 +1309,7 @@
           "publishTimestamp": 1794059467,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "e6e51858ebfdad8ba33d564df1dd653ff71641d8"
           },
           "engines": {
@@ -1321,7 +1321,7 @@
           "publishTimestamp": 1793852210,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "8536f0c80db01a9a06d787e87d8f50562ff88fc2"
           },
           "engines": {
@@ -1333,7 +1333,7 @@
           "publishTimestamp": 1792596273,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "aad917963099d9bbf98a75c0b79f843c25f08aa2"
           },
           "engines": {
@@ -1345,7 +1345,7 @@
           "publishTimestamp": 1792292606,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "url": "https://gitee.com/shamsi/dsh-spicy",
             "commit": "392137160f32cd083e328fc39d07c2e6ea187f55"
           },
           "engines": {
@@ -1365,9 +1365,9 @@
         "zh": "在当前 DSH 会话内说话，识别语音、分句播放回答，随时打断。"
       },
       "author": "kingcharleslzy-ai",
-      "homepage": "https://gh-proxy.com/https://github.com/kingcharleslzy-ai/dsh-breeze-voice#readme",
+      "homepage": "https://gitee.com/shamsi/dsh-breeze-voice",
       "repository": {
-        "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-breeze-voice"
+        "url": "https://gitee.com/shamsi/dsh-breeze-voice"
       },
       "versions": [
         {
@@ -1375,7 +1375,7 @@
           "publishTimestamp": 1794409356,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-breeze-voice",
+            "url": "https://gitee.com/shamsi/dsh-breeze-voice",
             "commit": "45b1ac48d50ffe286460a0882f4e7f7b3895af77"
           },
           "engines": {
@@ -1387,7 +1387,7 @@
           "publishTimestamp": 1793852218,
           "source": {
             "type": "git",
-            "url": "https://ghfast.top/https://github.com/kingcharleslzy-ai/dsh-breeze-voice",
+            "url": "https://gitee.com/shamsi/dsh-breeze-voice",
             "commit": "fe7d83efd7b5306578ebf6739a4bcbb50592adcf"
           },
           "engines": {
